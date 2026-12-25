@@ -1,0 +1,32 @@
+# Artefactos de compilación
+.gradle/
+build/
+app/build/
+**/build/
+out/
+*.iml
+.idea/
+.vscode/
+
+# Configuración local del SDK (nunca publicar rutas de tu máquina)
+local.properties
+
+# Firmas y claves: NUNCA subirlas al repositorio
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pem
+
+# APKs y paquetes (publicar en Releases, no en el repo)
+*.apk
+*.aab
+*.zip
+
+# Python (Chaquopy empaqueta las fuentes al compilar)
+__pycache__/
+*.pyc
+
+# Datos privados en tiempo de ejecución
+.spm_*
+servicloud_config.json
