@@ -8,8 +8,8 @@
 *Tu nube privada en casa: comparte archivos entre tus dispositivos por Wi‑Fi, sin cuentas, sin servidor externo y sin Internet.*
 
 <p align="center">
-  <img src="screenshot-1.png" width="300" alt="Consola de ServiCloud Free en el teléfono (administrador)">
-  <img src="screenshot-2.png" width="300" alt="Interfaz web de ServiCloud Free para invitados">
+  <img src="screenshot-1.jpg" width="300" alt="Consola de ServiCloud Free en el teléfono (administrador)">
+  <img src="screenshot-2.jpg" width="300" alt="Interfaz web de ServiCloud Free para invitados">
 </p>
 
 > Capturas reales de la aplicación: consola del teléfono (administrador) e interfaz web del invitado.
