@@ -38,7 +38,7 @@ El teléfono que ejecuta la app es el **Administrador**; los demás dispositivos
 - Notificación persistente del estado: «Servidor Activo» en primer plano y «Servidor Detenido» deslizable para descartarla
 - Historial de actividad y lista de dispositivos conectados
 - Sin cuentas, sin nube de terceros y sin rastreo: todo queda en tu red local
-- Gratuita para uso personal (ver [`LICENCE.md`](LICENCE.md)). Para uso empresarial o corporativo, puedes adquirir **ServiCloud Pro**, sin límites de dispositivos y seguridad extra. Consulta [servipremium.github.io](https://servipremium.github.io/).
+- Gratuita para uso personal (ver [`LICENCE.md`](LICENCE.md)). Para uso empresarial o corporativo, puedes adquirir **ServiCloud Pro**, sin límites de dispositivos y seguridad extra. Visita [NUESTRA TIENDA](https://servipremium.github.io/shop.html).
 
 ### System requirements:
 
