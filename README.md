@@ -3,7 +3,7 @@
 [![Versión](https://img.shields.io/badge/versión-v1.0.1-1565d8?style=flat-square)](RELEASES.md)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(ARM64)-3ddc84?style=flat-square)](https://developer.android.com)
 [![Licencia](https://img.shields.io/badge/licencia-gratis%2C%20no%20código%20abierto-lightgrey?style=flat-square)](LICENCE.md)
-[![Descargar](https://img.shields.io/badge/descargar-última%20versión-brightgreen?style=flat-square)](releases/latest)
+[![Descargar](https://img.shields.io/badge/descargar-última%20versión-brightgreen?style=flat-square)](https://github.com/servipremium/servicloud/releases/latest)
 
 *Tu nube privada en casa: comparte archivos entre tus dispositivos por Wi‑Fi, sin cuentas, sin servidor externo y sin Internet.*
 
@@ -50,11 +50,11 @@ El teléfono que ejecuta la app es el **Administrador**; los demás dispositivos
 
 ### Download:
 
-Descarga la app desde la página de [Releases](releases) de este repositorio. La última versión es la **v1.0.1**; el enlace directo a la descarga está en la tabla siguiente:
+Descarga la app desde la página de [Releases](https://github.com/servipremium/servicloud/releases) de este repositorio. La última versión es la **v1.0.1**; el enlace directo a la descarga está en la tabla siguiente:
 
 | Versión | Archivo | Tamaño | Descarga |
 |---|---|---|---|
-| **v1.0.1** (actual) | `ServiCloudFree-v1.0.1.apk` | 22,1 MB | [⬇ Descargar APK](releases/download/v1.0.1/ServiCloudFree-v1.0.1.apk) |
+| **v1.0.1** (actual) | `ServiCloudFree-v1.0.1.apk` | 22,1 MB | [⬇ Descargar APK](https://github.com/servipremium/servicloud/releases/download/v1.0.1/ServiCloudFree-v1.0.1.apk) |
 
 En cada release encontrarás también el SHA‑256 del archivo para comprobar que la descarga está completa. En [`RELEASES.md`](RELEASES.md) encontrarás cómo funciona esta versión y sus características.
 
