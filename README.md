@@ -7,9 +7,12 @@
 
 *Tu nube privada en casa: comparte archivos entre tus dispositivos por Wi‑Fi, sin cuentas, sin servidor externo y sin Internet.*
 
-![Consola en el teléfono](docs/capturas/consola-telefono.png) ![Interfaz web del invitado](docs/capturas/interfaz-invitado.png)
+<p align="center">
+  <img src="screenshot-1.png" width="300" alt="Consola de ServiCloud Free en el teléfono (administrador)">
+  <img src="screenshot-2.png" width="300" alt="Interfaz web de ServiCloud Free para invitados">
+</p>
 
-> Las imágenes son un boceto de la interfaz. Puedes sustituirlas por capturas reales conservando los mismos nombres de archivo.
+> Capturas reales de la aplicación: consola del teléfono (administrador) e interfaz web del invitado.
 
 ---
 
@@ -52,9 +55,8 @@ Descarga la app desde la página de [Releases](releases) de este repositorio. La
 | Versión | Archivo | Tamaño | Descarga |
 |---|---|---|---|
 | **v1.0.1** (actual) | `ServiCloudFree-v1.0.1.apk` | 22,1 MB | [⬇ Descargar APK](releases/download/v1.0.1/ServiCloudFree-v1.0.1.apk) |
-| v1.0.0 | `ServiCloudFree-v1.0.0.apk` | 22,1 MB | [⬇ Descargar APK](releases/download/v1.0.0/ServiCloudFree-v1.0.0.apk) |
 
-En cada release encontrarás también el SHA‑256 del archivo para comprobar que la descarga está completa. El historial completo de novedades y correcciones está en [`RELEASES.md`](RELEASES.md).
+En cada release encontrarás también el SHA‑256 del archivo para comprobar que la descarga está completa. En [`RELEASES.md`](RELEASES.md) encontrarás cómo funciona esta versión y sus características.
 
 ### Installation:
 

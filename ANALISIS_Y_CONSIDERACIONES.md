@@ -1,6 +1,6 @@
 # ServiCloud Free 1.0.1 — Verificación final, seguridad, caché y consideraciones
 
-Documento de revisión previo a la publicación en GitHub (código fuente).
+Documento de revisión previo a la publicación en GitHub.
 Ámbito: **solo la edición Free**. La edición Pro no se ha modificado.
 
 ---
@@ -38,13 +38,13 @@ Resultados de las búsquedas de higiene:
 
 ### 1.2. Caché
 
-Estado inicial y correcciones:
+Estado inicial y mejoras aplicadas:
 
 | Capa | Estado |
 |---|---|
 | Respuestas HTTP del servidor | Ya enviaban `Cache-Control: no-store, no-cache, must-revalidate, …, max-age=0`, `Pragma: no-cache` y `Expires: -1`. ✅ |
 | Cabeceras añadidas en esta revisión | `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: no-referrer`. ✅ |
-| WebView de administración | Usaba la caché por defecto del WebView. **Corregido:** `LOAD_NO_CACHE` (la consola siempre carga la interfaz empaquetada actual). ✅ |
+| WebView de administración | Usaba la caché por defecto del WebView. **Mejorado:** `LOAD_NO_CACHE` (la consola siempre carga la interfaz empaquetada actual). ✅ |
 | Descargas en dispositivos invitados | La API responde `no-store`, pero un navegador invitado puede guardar lo descargado si el usuario elige «guardar». Es el comportamiento esperado de una descarga, no caché del servidor. ⚠️ (informativo) |
 
 ### 1.3. Blindaje aplicado (solo Free, sin alterar funcionalidades)
